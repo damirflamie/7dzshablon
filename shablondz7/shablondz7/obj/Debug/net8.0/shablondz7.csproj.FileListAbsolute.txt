@@ -1,0 +1,14 @@
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\bin\Debug\net8.0\shablondz7.exe
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\bin\Debug\net8.0\shablondz7.deps.json
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\bin\Debug\net8.0\shablondz7.runtimeconfig.json
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\bin\Debug\net8.0\shablondz7.dll
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\bin\Debug\net8.0\shablondz7.pdb
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\shablondz7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\shablondz7.AssemblyInfoInputs.cache
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\shablondz7.AssemblyInfo.cs
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\shablondz7.csproj.CoreCompileInputs.cache
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\shablondz7.dll
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\refint\shablondz7.dll
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\shablondz7.pdb
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\shablondz7.genruntimeconfig.cache
+C:\Users\dmflame\source\repos\shablondz7\shablondz7\obj\Debug\net8.0\ref\shablondz7.dll
